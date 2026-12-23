@@ -1,12 +1,12 @@
 # Hi, I'm Shalev
 
-I'm a backend and full-stack engineer. I like building secure APIs and practical LLM tooling.
+I'm a backend engineer with 5+ years of experience building distributed systems in C#, Python and TypeScript for fintech and cybersecurity. I also build LLM features, including RAG pipelines and MCP tools.
 
-**Main tools:** Python · TypeScript · C#/.NET · SQL · Docker
+**Languages:** C# · Python · TypeScript  
+**Backend:** FastAPI · Node.js · RabbitMQ · Redis · PostgreSQL · Elasticsearch  
+**Infrastructure:** Docker · Kubernetes · AWS (Certified Cloud Practitioner)
 
-<!-- Add your LinkedIn URL, then remove these comment markers:
-[LinkedIn](https://www.linkedin.com/in/YOUR-HANDLE)
--->
+[Connect with me on LinkedIn](https://www.linkedin.com/in/shalev-yegudayev)
 
 ## Selected projects
 
